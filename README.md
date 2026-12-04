@@ -1,4 +1,4 @@
-# BBC News Headlines
+# headlines
 
 A small Python script that connects to BBC News, extracts up to five unique headlines, and prints them in the terminal.
 
